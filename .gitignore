@@ -1,1 +1,9 @@
-
+opencode.json
+.opencode/
+.env
+.env.*
+*.key
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
